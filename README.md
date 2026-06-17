@@ -1,5 +1,7 @@
 # dep-checker
 
+English | [中文](README.zh-CN.md)
+
 Cross-platform skill dependency scanner for AI agent skills. Works with Claude Code, Codex, OpenCode, OpenClaw, and any agent that uses file-based skills.
 
 ## What it does
